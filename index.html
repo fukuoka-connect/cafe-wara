@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe 藁 | 志免町の発酵食カフェ</title>
+<meta name="description" content="福岡県糟屋郡志免町。玄米と麹、丁寧に淹れた一杯。からだがほどける時間を、古民家カフェで。営業時間11:00-17:00、日曜定休。">
+<link rel="canonical" href="https://fukuoka-connect.github.io/cafe-wara/">
+
+<!-- OGP -->
+<meta property="og:title" content="Cafe 藁 | 志免町の発酵食カフェ">
+<meta property="og:description" content="玄米と麹、丁寧に淹れた一杯。からだがほどける時間を、古民家カフェで。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fukuoka-connect.github.io/cafe-wara/">
+<meta property="og:site_name" content="Cafe 藁">
+<meta property="og:image" content="https://placehold.co/1200x630/F5F0E8/2C2C2C?text=Cafe+%E8%97%81">
+<meta property="og:locale" content="ja_JP">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cafe 藁 | 志免町の発酵食カフェ">
+<meta name="twitter:description" content="玄米と麹、丁寧に淹れた一杯。からだがほどける時間を、古民家カフェで。">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Cafe 藁",
+  "description": "志免町の発酵食カフェ。玄米と麹、丁寧に淹れた一杯。",
+  "url": "https://fukuoka-connect.github.io/cafe-wara/",
+  "telephone": "080-6868-2198",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "志免中央3-6-11",
+    "addressLocality": "糟屋郡志免町",
+    "addressRegion": "福岡県",
+    "postalCode": "811-2244",
+    "addressCountry": "JP"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "11:00",
+    "closes": "17:00"
+  },
+  "servesCuisine": "発酵食・カフェ",
+  "priceRange": "$$"
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Maru+Gothic:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ===== RESET ===== */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit}
+ul,ol{list-style:none}
+
+/* ===== VARIABLES ===== */
+:root{
+  --bg: #F5F0E8;
+  --bg-warm: #EDE7DB;
+  --surface: #FAFAF6;
+  --dark: #2C2C2C;
+  --dark-soft: #4A4A4A;
+  --matcha: #7B8B6F;
+  --matcha-deep: #5E6B54;
+  --azuki: #8B4D5C;
+  --azuki-light: #A6697A;
+  --cream: #F0E8D8;
+
+  --font-mincho: 'Zen Old Mincho', serif;
+  --font-maru: 'Zen Maru Gothic', sans-serif;
+
+  --ease-out: cubic-bezier(.25,.46,.45,.94);
+}
+
+/* ===== BASE ===== */
+body{
+  font-family: var(--font-maru);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 2;
+  color: var(--dark);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+.sm{font-size:0.78em;font-weight:300}
+
+/* ===== NAV ===== */
+.nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background .48s var(--ease-out), box-shadow .48s var(--ease-out);
+}
+.nav.scrolled{
+  background: rgba(245,240,232,.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(44,44,44,.06);
+}
+.nav__logo{
+  font-family: var(--font-mincho);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  color: var(--dark);
+}
+.nav__cta{
+  font-family: var(--font-maru);
+  font-size: .75rem;
+  font-weight: 400;
+  letter-spacing: .08em;
+  color: var(--dark-soft);
+  padding: 8px 20px;
+  border: 1px solid rgba(44,44,44,.2);
+  transition: all .22s var(--ease-out);
+}
+.nav__cta:hover{
+  background: var(--dark);
+  color: var(--bg);
+  border-color: var(--dark);
+}
+
+/* ===== HERO ===== */
+.hero{
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 40px;
+  overflow: hidden;
+}
+.hero__bg-char{
+  position: absolute;
+  font-family: var(--font-mincho);
+  font-size: clamp(300px, 45vw, 600px);
+  font-weight: 900;
+  color: var(--dark);
+  opacity: .03;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.hero__catch{
+  font-family: var(--font-mincho);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: .25em;
+  line-height: 1.8;
+  color: var(--dark);
+  position: relative;
+  z-index: 1;
+}
+.hero__sub{
+  font-family: var(--font-maru);
+  font-size: .8rem;
+  font-weight: 300;
+  letter-spacing: .2em;
+  color: var(--dark-soft);
+  margin-top: 40px;
+  position: relative;
+  z-index: 1;
+}
+.hero__line{
+  width: 1px;
+  height: 80px;
+  background: var(--dark);
+  opacity: .15;
+  margin-top: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== SECTION SPACING ===== */
+.sec--300{padding-top:300px}
+.sec--260{padding-top:260px}
+.sec--240{padding-top:240px}
+.sec--220{padding-top:220px}
+.sec--200{padding-top:200px}
+
+/* ===== PHILOSOPHY (発酵食の哲学) ===== */
+.philosophy{
+  position: relative;
+  padding-bottom: 160px;
+  overflow: hidden;
+}
+.philosophy__bg-char{
+  position: absolute;
+  font-family: var(--font-mincho);
+  font-size: clamp(200px, 35vw, 480px);
+  font-weight: 900;
+  color: var(--dark);
+  opacity: .03;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  right: -5%;
+  top: 10%;
+}
+.philosophy__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.philosophy__vertical{
+  writing-mode: vertical-rl;
+  font-family: var(--font-mincho);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: .3em;
+  line-height: 2.5;
+  color: var(--dark);
+  justify-self: end;
+  padding-top: 40px;
+}
+.philosophy__content{
+  padding-top: 20px;
+}
+.philosophy__label{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--matcha);
+  margin-bottom: 40px;
+}
+.philosophy__text{
+  font-size: .95rem;
+  line-height: 2.4;
+  color: var(--dark-soft);
+  max-width: 480px;
+}
+.philosophy__text p + p{
+  margin-top: 2em;
+}
+.philosophy__items{
+  display: flex;
+  gap: 60px;
+  margin-top: 60px;
+}
+.philosophy__item-title{
+  font-family: var(--font-mincho);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1;
+}
+.philosophy__item-sub{
+  font-family: var(--font-maru);
+  font-size: .72rem;
+  font-weight: 300;
+  letter-spacing: .15em;
+  color: var(--dark-soft);
+  margin-top: 8px;
+}
+
+/* ===== COFFEE ===== */
+.coffee{
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 160px;
+}
+.coffee__bg-char{
+  position: absolute;
+  font-family: var(--font-mincho);
+  font-size: clamp(160px, 25vw, 350px);
+  font-weight: 900;
+  color: var(--dark);
+  opacity: .03;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  left: 5%;
+  top: 5%;
+}
+.coffee__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.coffee__header{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 80px;
+}
+.coffee__title{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 400;
+  letter-spacing: .08em;
+  line-height: 1.4;
+}
+.coffee__title-accent{
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 900;
+  display: block;
+  letter-spacing: -.02em;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.coffee__label{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .3em;
+  color: var(--matcha);
+}
+.coffee__grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+.coffee__card{
+  padding: 48px 32px;
+  background: var(--surface);
+  position: relative;
+}
+.coffee__card:nth-child(2){
+  transform: translateY(40px);
+}
+.coffee__card-num{
+  font-family: var(--font-mincho);
+  font-size: 4rem;
+  font-weight: 900;
+  color: var(--dark);
+  opacity: .06;
+  line-height: 1;
+  position: absolute;
+  top: 20px;
+  right: 24px;
+}
+.coffee__card-name{
+  font-family: var(--font-mincho);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  margin-bottom: 8px;
+}
+.coffee__card-en{
+  font-family: var(--font-maru);
+  font-size: .65rem;
+  font-weight: 300;
+  letter-spacing: .2em;
+  color: var(--matcha);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.coffee__card-text{
+  font-size: .85rem;
+  line-height: 2.2;
+  color: var(--dark-soft);
+}
+.coffee__note{
+  font-family: var(--font-maru);
+  font-size: .8rem;
+  font-weight: 300;
+  color: var(--dark-soft);
+  text-align: right;
+  margin-top: 40px;
+  letter-spacing: .05em;
+}
+
+/* ===== SWEETS ===== */
+.sweets{
+  position: relative;
+  padding-bottom: 160px;
+  overflow: hidden;
+}
+.sweets__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.sweets__image{
+  aspect-ratio: 4/5;
+  background: var(--bg-warm);
+  overflow: hidden;
+}
+.sweets__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sweets__content{}
+.sweets__label{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .3em;
+  color: var(--matcha);
+  margin-bottom: 32px;
+}
+.sweets__title{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.6rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  letter-spacing: .08em;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+.sweets__text{
+  font-size: .9rem;
+  line-height: 2.4;
+  color: var(--dark-soft);
+  max-width: 420px;
+}
+.sweets__detail{
+  font-family: var(--font-mincho);
+  font-size: .78rem;
+  color: var(--dark-soft);
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(44,44,44,.08);
+}
+
+/* ===== SPACE (古民家空間) ===== */
+.space{
+  position: relative;
+  padding-bottom: 160px;
+  overflow: hidden;
+}
+.space__bg-char{
+  position: absolute;
+  font-family: var(--font-mincho);
+  font-size: clamp(200px, 30vw, 400px);
+  font-weight: 900;
+  color: var(--dark);
+  opacity: .03;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  left: -8%;
+  bottom: 10%;
+}
+.space__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.space__header{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: 80px;
+}
+.space__title{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 400;
+  letter-spacing: .12em;
+  line-height: 1.6;
+}
+.space__vertical{
+  writing-mode: vertical-rl;
+  font-family: var(--font-mincho);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: .4em;
+  line-height: 2;
+  color: var(--dark-soft);
+}
+.space__gallery{
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+}
+.space__img{
+  background: var(--bg-warm);
+  overflow: hidden;
+}
+.space__img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.space__img--main{
+  grid-row: 1 / 3;
+  aspect-ratio: 3/4;
+}
+.space__img--sub1{
+  aspect-ratio: 4/3;
+}
+.space__img--sub2{
+  aspect-ratio: 4/3;
+}
+.space__caption{
+  font-family: var(--font-maru);
+  font-size: .75rem;
+  font-weight: 300;
+  color: var(--dark-soft);
+  letter-spacing: .1em;
+  margin-top: 24px;
+  text-align: right;
+}
+
+/* ===== VEGAN ===== */
+.vegan{
+  position: relative;
+  padding-bottom: 100px;
+  text-align: center;
+}
+.vegan__inner{
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.vegan__title{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  font-weight: 400;
+  letter-spacing: .15em;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+.vegan__text{
+  font-size: .88rem;
+  line-height: 2.4;
+  color: var(--dark-soft);
+}
+.vegan__badges{
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 48px;
+}
+.vegan__badge{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .15em;
+  color: var(--matcha-deep);
+  padding: 8px 20px;
+  border: 1px solid rgba(123,139,111,.25);
+}
+
+/* ===== VOICE ===== */
+.voice{
+  position: relative;
+  padding-bottom: 120px;
+}
+.voice__inner{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.voice__label{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .3em;
+  color: var(--matcha);
+  margin-bottom: 80px;
+  text-align: center;
+}
+.voice__item{
+  margin-bottom: 80px;
+}
+.voice__item:last-child{
+  margin-bottom: 0;
+}
+.voice__quote{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: .05em;
+  line-height: 2.2;
+  color: var(--dark);
+  position: relative;
+  padding-left: 32px;
+}
+.voice__quote::before{
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .5em;
+  width: 1px;
+  height: calc(100% - 1em);
+  background: var(--matcha);
+  opacity: .3;
+}
+.voice__attr{
+  font-family: var(--font-maru);
+  font-size: .72rem;
+  font-weight: 300;
+  color: var(--dark-soft);
+  letter-spacing: .1em;
+  margin-top: 16px;
+  padding-left: 32px;
+}
+
+/* ===== ACCESS ===== */
+.access{
+  background: var(--dark);
+  color: var(--bg);
+  padding: 120px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.access__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.access__info{}
+.access__label{
+  font-family: var(--font-maru);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .3em;
+  color: var(--matcha);
+  margin-bottom: 40px;
+}
+.access__name{
+  font-family: var(--font-mincho);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin-bottom: 48px;
+}
+.access__detail{
+  font-size: .85rem;
+  line-height: 2.4;
+  color: rgba(245,240,232,.7);
+}
+.access__detail dt{
+  font-weight: 400;
+  color: var(--bg);
+  margin-top: 16px;
+}
+.access__detail dt:first-child{
+  margin-top: 0;
+}
+.access__detail dd{
+  font-weight: 300;
+}
+.access__tel{
+  display: inline-block;
+  font-family: var(--font-mincho);
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: .08em;
+  color: var(--bg);
+  margin-top: 32px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(245,240,232,.2);
+  transition: border-color .22s var(--ease-out);
+}
+.access__tel:hover{
+  border-color: rgba(245,240,232,.5);
+}
+.access__map{
+  aspect-ratio: 1/1;
+  background: rgba(245,240,232,.05);
+  overflow: hidden;
+}
+.access__map iframe{
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(1) contrast(.9);
+  opacity: .8;
+}
+
+/* ===== CTA ===== */
+.cta{
+  text-align: center;
+  padding: 160px 40px;
+  position: relative;
+}
+.cta__title{
+  font-family: var(--font-mincho);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: .12em;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+.cta__link{
+  display: inline-block;
+  font-family: var(--font-maru);
+  font-size: .85rem;
+  font-weight: 400;
+  letter-spacing: .15em;
+  color: var(--dark);
+  padding: 16px 48px;
+  border: 1px solid var(--dark);
+  transition: all .22s var(--ease-out);
+}
+.cta__link:hover{
+  background: var(--dark);
+  color: var(--bg);
+}
+.cta__handle{
+  font-family: var(--font-maru);
+  font-size: .75rem;
+  font-weight: 300;
+  color: var(--dark-soft);
+  margin-top: 20px;
+  letter-spacing: .1em;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+  padding: 40px;
+  text-align: center;
+  font-family: var(--font-maru);
+  font-size: .65rem;
+  font-weight: 300;
+  color: var(--dark-soft);
+  letter-spacing: .1em;
+}
+
+/* ===== STRIPE PATTERN (decorative) ===== */
+body::before{
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 39px,
+    rgba(44,44,44,.04) 39px,
+    rgba(44,44,44,.04) 40px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity .8s var(--ease-out), transform .8s var(--ease-out);
+}
+.reveal.visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px){
+  .nav{padding:16px 24px}
+  .nav__logo{font-size:1.2rem}
+
+  .hero{padding:0 24px}
+  .hero__catch{letter-spacing:.12em}
+
+  .philosophy__inner{
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 0 24px;
+  }
+  .philosophy__vertical{
+    writing-mode: horizontal-tb;
+    font-size: 1.3rem;
+    letter-spacing: .12em;
+    justify-self: start;
+  }
+  .philosophy__items{
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .coffee__inner{padding: 0 24px}
+  .coffee__header{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .coffee__grid{
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .coffee__card:nth-child(2){transform:none}
+
+  .sweets__inner{
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 0 24px;
+  }
+
+  .space__inner{padding: 0 24px}
+  .space__header{
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .space__vertical{
+    writing-mode: horizontal-tb;
+    font-size: .85rem;
+    letter-spacing: .15em;
+  }
+  .space__gallery{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .space__img--main{
+    grid-row: auto;
+    aspect-ratio: 16/10;
+  }
+
+  .vegan__inner{padding: 0 24px}
+
+  .voice__inner{padding: 0 24px}
+
+  .access{padding: 80px 24px}
+  .access__inner{
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .access__map{aspect-ratio:16/10}
+
+  .cta{padding:100px 24px}
+
+  .sec--300{padding-top:180px}
+  .sec--260{padding-top:160px}
+  .sec--240{padding-top:150px}
+  .sec--220{padding-top:140px}
+  .sec--200{padding-top:120px}
+
+  body::before{
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 29px,
+      rgba(44,44,44,.03) 29px,
+      rgba(44,44,44,.03) 30px
+    );
+  }
+}
+
+@media (max-width: 480px){
+  .hero__bg-char{font-size:200px}
+  .philosophy__bg-char{font-size:160px}
+  .coffee__title-accent{font-size:2.5rem}
+  .coffee__card{padding:36px 24px}
+  .coffee__card-num{font-size:3rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav__logo">藁</a>
+  <a href="https://www.instagram.com/cafe_wara/" target="_blank" rel="noopener noreferrer" class="nav__cta">Instagram</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="hero__bg-char" aria-hidden="true">藁</span>
+  <h1 class="hero__catch">
+    からだ<span class="sm">が、</span><br>ほどける<span class="sm">。</span>
+  </h1>
+  <p class="hero__sub">志免町<span class="sm">の</span>発酵食<span class="sm">と</span>珈琲</p>
+  <div class="hero__line" aria-hidden="true"></div>
+</section>
+
+<!-- 発酵食の哲学 -->
+<section class="philosophy sec--300">
+  <span class="philosophy__bg-char" aria-hidden="true">麹</span>
+  <div class="philosophy__inner">
+    <div class="philosophy__vertical reveal">
+      時間<span class="sm">が、</span><br>おいしさ<span class="sm">に</span>なる<span class="sm">。</span>
+    </div>
+    <div class="philosophy__content reveal">
+      <p class="philosophy__label">FERMENTATION</p>
+      <div class="philosophy__text">
+        <p>
+          朝、麹<span class="sm">に</span>手<span class="sm">を</span>入れる。<br>
+          昨日仕込んだ味噌<span class="sm">の</span>様子<span class="sm">を</span>見る。<br>
+          玄米<span class="sm">が</span>炊き上がる匂い<span class="sm">で、</span>一日<span class="sm">が</span>始まる。
+        </p>
+        <p>
+          発酵<span class="sm">は、</span>待つこと。<br>
+          急がず、ごまかさず、菌<span class="sm">の</span>仕事<span class="sm">を</span>信じる。<br>
+          その時間<span class="sm">が</span>そのまま、味<span class="sm">に</span>なる。
+        </p>
+      </div>
+      <div class="philosophy__items">
+        <div>
+          <div class="philosophy__item-title">玄米</div>
+          <div class="philosophy__item-sub">毎朝、土鍋<span class="sm">で</span>炊く</div>
+        </div>
+        <div>
+          <div class="philosophy__item-title">味噌</div>
+          <div class="philosophy__item-sub">自家製、天然醸造</div>
+        </div>
+        <div>
+          <div class="philosophy__item-title">麹</div>
+          <div class="philosophy__item-sub">甘酒・調味料<span class="sm">の</span>素</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- コーヒーのこだわり -->
+<section class="coffee sec--260">
+  <span class="coffee__bg-char" aria-hidden="true">珈</span>
+  <div class="coffee__inner">
+    <div class="coffee__header reveal">
+      <h2 class="coffee__title">
+        <span class="coffee__title-accent">三杯、</span>
+        三通り<span class="sm">の</span>淹れ方<span class="sm">。</span>
+      </h2>
+      <p class="coffee__label">COFFEE</p>
+    </div>
+    <div class="coffee__grid">
+      <div class="coffee__card reveal">
+        <span class="coffee__card-num" aria-hidden="true">01</span>
+        <h3 class="coffee__card-name">サイフォン</h3>
+        <p class="coffee__card-en">Syphon</p>
+        <p class="coffee__card-text">
+          炎<span class="sm">と</span>蒸気<span class="sm">で</span>抽出する、透明感<span class="sm">の</span>ある一杯。<br>
+          フルーティーな浅煎り<span class="sm">に。</span>
+        </p>
+      </div>
+      <div class="coffee__card reveal">
+        <span class="coffee__card-num" aria-hidden="true">02</span>
+        <h3 class="coffee__card-name">ネルドリップ</h3>
+        <p class="coffee__card-en">Nel Drip</p>
+        <p class="coffee__card-text">
+          布<span class="sm">が</span>油分<span class="sm">を</span>含み、まろやか<span class="sm">な</span>口当たり<span class="sm">に。</span><br>
+          深煎り<span class="sm">の</span>コク<span class="sm">を</span>引き出す。
+        </p>
+      </div>
+      <div class="coffee__card reveal">
+        <span class="coffee__card-num" aria-hidden="true">03</span>
+        <h3 class="coffee__card-name">ペーパードリップ</h3>
+        <p class="coffee__card-en">Paper Drip</p>
+        <p class="coffee__card-text">
+          クリーン<span class="sm">で</span>雑味<span class="sm">の</span>ない味わい。<br>
+          豆本来<span class="sm">の</span>個性<span class="sm">が</span>際立つ。
+        </p>
+      </div>
+    </div>
+    <p class="coffee__note reveal">豆<span class="sm">の</span>状態<span class="sm">に</span>合わせて、抽出法<span class="sm">を</span>ご提案します</p>
+  </div>
+</section>
+
+<!-- 自家製スイーツ -->
+<section class="sweets sec--240">
+  <div class="sweets__inner">
+    <div class="sweets__image reveal">
+      <img src="https://placehold.co/600x750/EDE7DB/2C2C2C?text=cheesecake" alt="自家製チーズケーキ" loading="lazy">
+    </div>
+    <div class="sweets__content reveal">
+      <p class="sweets__label">SWEETS</p>
+      <h2 class="sweets__title">
+        焼きたて<span class="sm">の</span><br>
+        チーズケーキ<span class="sm">。</span>
+      </h2>
+      <p class="sweets__text">
+        毎朝焼き上げる、自家製<span class="sm">の</span>チーズケーキ。<br>
+        甘さ<span class="sm">は</span>控えめ、チーズ<span class="sm">の</span>味<span class="sm">が</span>しっかり。<br>
+        珈琲<span class="sm">と</span>合わせると、ちょうどいい。
+      </p>
+      <p class="sweets__detail">
+        その日<span class="sm">の</span>焼き上がり<span class="sm">は、</span>Instagram<span class="sm">で</span>お知らせしています
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 古民家空間 -->
+<section class="space sec--260">
+  <span class="space__bg-char" aria-hidden="true">間</span>
+  <div class="space__inner">
+    <div class="space__header reveal">
+      <h2 class="space__title">
+        古民家<span class="sm">を、</span><br>
+        もう一度<span class="sm">。</span>
+      </h2>
+      <div class="space__vertical">
+        静けさ<span class="sm">の</span>中<span class="sm">に</span><br>ある<span class="sm">、</span>豊かさ
+      </div>
+    </div>
+    <div class="space__gallery reveal">
+      <div class="space__img space__img--main">
+        <img src="https://placehold.co/720x960/EDE7DB/2C2C2C?text=interior+main" alt="古民家の空間" loading="lazy">
+      </div>
+      <div class="space__img space__img--sub1">
+        <img src="https://placehold.co/480x360/EDE7DB/2C2C2C?text=detail" alt="空間のディテール" loading="lazy">
+      </div>
+      <div class="space__img space__img--sub2">
+        <img src="https://placehold.co/480x360/EDE7DB/2C2C2C?text=light" alt="光の入る空間" loading="lazy">
+      </div>
+    </div>
+    <p class="space__caption reveal">2024<span class="sm">年</span>リニューアル</p>
+  </div>
+</section>
+
+<!-- ヴィーガン対応 -->
+<section class="vegan sec--220">
+  <div class="vegan__inner reveal">
+    <h2 class="vegan__title">
+      選べる<span class="sm">、</span><br>
+      <span class="sm">という</span>自由<span class="sm">。</span>
+    </h2>
+    <p class="vegan__text">
+      ヴィーガン、グルテンフリー<span class="sm">の</span>メニュー<span class="sm">を</span>ご用意しています。<br>
+      制限ではなく、選択肢<span class="sm">として。</span>
+    </p>
+    <div class="vegan__badges">
+      <span class="vegan__badge">Vegan</span>
+      <span class="vegan__badge">Gluten Free</span>
+    </div>
+  </div>
+</section>
+
+<!-- 声 -->
+<section class="voice sec--240">
+  <div class="voice__inner">
+    <p class="voice__label">VOICE</p>
+    <div class="voice__item reveal">
+      <blockquote class="voice__quote">
+        ここ<span class="sm">に</span>来ると、なぜか深呼吸したくなる。<br>
+        ごはん<span class="sm">も</span>珈琲<span class="sm">も、</span>全部やさしい。
+      </blockquote>
+      <p class="voice__attr">30代 女性</p>
+    </div>
+    <div class="voice__item reveal">
+      <blockquote class="voice__quote">
+        味噌汁<span class="sm">を</span>飲んだ瞬間、<br>
+        「ああ、これだ」と思った。
+      </blockquote>
+      <p class="voice__attr">40代 男性</p>
+    </div>
+    <div class="voice__item reveal">
+      <blockquote class="voice__quote">
+        子連れ<span class="sm">でも</span>気兼ねなく過ごせる。<br>
+        それだけ<span class="sm">で、</span>もう十分ありがたい。
+      </blockquote>
+      <p class="voice__attr">30代 女性</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section class="access" id="access">
+  <div class="access__inner">
+    <div class="access__info reveal">
+      <p class="access__label">ACCESS</p>
+      <h2 class="access__name">Cafe 藁</h2>
+      <dl class="access__detail">
+        <dt>住所</dt>
+        <dd>福岡県糟屋郡志免町志免中央3-6-11</dd>
+        <dt>営業時間</dt>
+        <dd>11:00 - 17:00</dd>
+        <dt>定休日</dt>
+        <dd>日曜日</dd>
+      </dl>
+      <a href="tel:08068682198" class="access__tel">080-6868-2198</a>
+    </div>
+    <div class="access__map reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5!2d130.48!3d33.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDM0JzQ4LjAiTiAxMzDCsDI4JzQ4LjAiRQ!5e0!3m2!1sja!2sjp!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Cafe藁の地図">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta sec--200">
+  <div class="reveal">
+    <h2 class="cta__title">
+      今日<span class="sm">の</span>一皿<span class="sm">を、</span><br>
+      見<span class="sm">に</span>いく<span class="sm">。</span>
+    </h2>
+    <a href="https://www.instagram.com/cafe_wara/" target="_blank" rel="noopener noreferrer" class="cta__link">Instagram</a>
+    <p class="cta__handle">@cafe_wara</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>Cafe 藁 &mdash; 福岡県糟屋郡志免町志免中央3-6-11</p>
+</footer>
+
+<script>
+// NAV scroll effect
+const nav = document.getElementById('nav');
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 100) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+}, { passive: true });
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15,
+  rootMargin: '0px 0px -60px 0px'
+});
+reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
